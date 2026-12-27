@@ -1,4 +1,6 @@
-<h1>linkedin-agent</h1>
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="linkedin-agent — GitHub activity • AI-assisted post generation">
+</h1>
 <p>
   <strong><strong>Autonomous LinkedIn Agent with real-time terminal UI and LLM-powered content generation</strong></strong>
 </p>
