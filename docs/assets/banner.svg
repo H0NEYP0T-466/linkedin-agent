@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1200" height="300" viewBox="0 0 1200 300"><title id="title">linkedin-agent</title><desc id="desc">GitHub activity • AI-assisted post generation. Original stylized product illustration.</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11273b"/><stop offset="1" stop-color="#244f71"/></linearGradient></defs><rect x="1" y="1" width="1198" height="298" rx="26" fill="url(#bg)" stroke="#8cd0ff" stroke-opacity=".5" stroke-width="2"/><path d="M680 24v252" stroke="#8cd0ff" stroke-opacity=".2" stroke-width="2"/><g font-family="system-ui, sans-serif"><rect x="56" y="63" width="46" height="5" rx="2" fill="#8cd0ff"/><text x="116" y="73" fill="#8cd0ff" font-size="23" font-weight="700" letter-spacing="1">AGENTS / CONTENT</text><text x="54" y="149" fill="#ffffff" font-size="62" font-weight="740">linkedin-agent</text><text x="57" y="202" fill="#8cd0ff" font-size="29" font-weight="500">GitHub activity • AI-assisted post generation</text><g font-family="system-ui,sans-serif"><rect x="737" y="42" width="184" height="216" rx="17" fill="#183c58" stroke="#8cd0ff"/><g stroke="#8cd0ff" stroke-width="4" fill="none"><path d="M778 78v104m0-64c30 0 82 0 82-40m-82 85c35 0 82 0 82 43"/></g><g fill="#8cd0ff"><circle cx="778" cy="78" r="10"/><circle cx="778" cy="132" r="10"/><circle cx="778" cy="182" r="10"/><circle cx="860" cy="78" r="10"/><circle cx="860" cy="206" r="10"/></g><path d="M930 150h40m-10-10 12 10-12 10" fill="none" stroke="#8cd0ff" stroke-width="4"/><rect x="985" y="42" width="155" height="216" rx="15" fill="#335b79" stroke="#8cd0ff"/><circle cx="1007" cy="77" r="11" fill="#8cd0ff"/><rect x="1026" y="72" width="95" height="11" rx="4" fill="#d6ebff"/><g fill="#d6ebff"><rect x="1001" y="110" width="123" height="9" rx="4"/><rect x="1001" y="134" width="100" height="9" rx="4"/><rect x="1001" y="158" width="118" height="9" rx="4"/></g><rect x="1001" y="204" width="122" height="25" rx="6" fill="#8cd0ff"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">linkedin-agent</title><desc id="desc">A retro terminal watches repository activity and tech news, generates draft posts, and sends drafts for Telegram approval before publishing.</desc>
+<rect width="1200" height="300" rx="14" fill="#0d1010"/>
+<rect x="15" y="15" width="1170" height="270" rx="10" fill="#111918" stroke="#425b52" stroke-width="2"/>
+<rect x="15" y="15" width="1170" height="30" rx="10" fill="#24352f"/>
+<circle cx="33" cy="30" r="4" fill="#df8982"/><circle cx="46" cy="30" r="4" fill="#efd198"/><circle cx="59" cy="30" r="4" fill="#98dfb5"/>
+<text x="600" y="35" text-anchor="middle" fill="#acc8bb" font-size="13" font-family="monospace">agent / live terminal</text>
+<g font-family="monospace">
+<text x="43" y="102" font-size="51" font-weight="bold" fill="#c2ffe0">linkedin-agent</text>
+<text x="44" y="132" font-size="20" fill="#a6cab9">Repository-aware AI post drafts</text>
+<g font-size="16"><text x="44" y="171" fill="#79d9ae">[watch]</text><text x="143" y="171" fill="#d7e9d9">scan repositories / tech RSS</text><text x="44" y="197" fill="#79d9ae">[draft]</text><text x="143" y="197" fill="#d7e9d9">generate with LongCat</text><text x="44" y="223" fill="#efd198">[review]</text><text x="143" y="223" fill="#d7e9d9">await Telegram approval</text><text x="44" y="249" fill="#79d9ae">$</text><rect x="64" y="235" width="10" height="17" fill="#79d9ae"/></g>
+<path d="M598 60V266" stroke="#314841"/>
+<text x="621" y="76" fill="#9ebcaf" font-size="14">WORKFLOW</text>
+</g>
+<g transform="translate(620 93)" font-family="sans-serif">
+<path d="M0 0H221V145H0Z" fill="#1c3029" stroke="#42745c" stroke-width="2"/>
+<g stroke="#9be2ba" stroke-width="2.5" fill="none"><path d="M23 25V117M23 51C23 80 50 67 50 94"/><circle cx="23" cy="25" r="5" fill="#1c3029"/><circle cx="23" cy="51" r="5" fill="#1c3029"/><circle cx="23" cy="80" r="5" fill="#1c3029"/><circle cx="23" cy="117" r="5" fill="#1c3029"/><circle cx="50" cy="94" r="5" fill="#1c3029"/></g>
+<text x="70" y="31" fill="#d3eedf" font-size="16" font-weight="bold">GitHub activity</text><path d="M70 47H196M70 66H174M70 85H196M70 104H166" stroke="#688c7a" stroke-width="4" stroke-linecap="round"/>
+<path d="M235 68H264M257 61 264 68 257 75" stroke="#9be2ba" stroke-width="2.5" fill="none"/>
+<rect x="277" y="0" width="268" height="145" rx="8" fill="#e6f0ea"/>
+<circle cx="302" cy="24" r="11" fill="#28749c"/><path d="M295 24 308 18 305 30 301 26 298 28Z" fill="#fff"/>
+<text x="321" y="29" font-size="17" font-weight="bold" fill="#233c30">Post draft</text><path d="M294 47H528" stroke="#b5cabc"/>
+<path d="M294 65H517M294 81H487M294 97H503" stroke="#9db7ab" stroke-width="6" stroke-linecap="round"/>
+<rect x="294" y="112" width="235" height="23" rx="5" fill="#f3dfae"/>
+<text x="411" y="129" text-anchor="middle" fill="#56441b" font-size="14" font-weight="bold">Approval pending</text>
+</g><text x="1165" y="265" text-anchor="end" font-family="monospace" font-size="13" fill="#9ebcaf">Illustrative session</text>
+</svg>
