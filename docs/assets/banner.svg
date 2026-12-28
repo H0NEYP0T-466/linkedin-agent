@@ -1,22 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">linkedin-agent</title><desc id="desc">A single crafted post draft floats in darkness over luminous green terminal-style typography and a subtle cursor.</desc>
-<defs><linearGradient id="paper" x2=".85" y2="1"><stop stop-color="#f4fff5"/><stop offset="1" stop-color="#b5cdb9"/></linearGradient><radialGradient id="spot"><stop stop-color="#2c6b26" stop-opacity=".55"/><stop offset="1" stop-color="#2c6b26" stop-opacity="0"/></radialGradient><linearGradient id="corner" x2="1" y2="1"><stop stop-color="#93d8a1"/><stop offset="1" stop-color="#5e9967"/></linearGradient></defs>
-<rect width="1200" height="300" rx="16" fill="#000"/>
-<ellipse cx="920" cy="150" rx="310" ry="213" fill="url(#spot)"/>
-<g stroke="#39ff14" stroke-opacity=".09" stroke-width="1"><path d="M0 20H1200M0 40H1200M0 60H1200M0 80H1200M0 100H1200M0 120H1200M0 140H1200M0 160H1200M0 180H1200M0 200H1200M0 220H1200M0 240H1200M0 260H1200M0 280H1200"/></g>
-<g transform="translate(902 146) rotate(12)">
-<rect x="-136" y="-106" width="296" height="221" rx="11" fill="#061206" opacity=".7" transform="translate(12 12)"/>
-<path d="M-136-106H109L159-56V113H-136Z" fill="url(#paper)" stroke="#a6e5ac" stroke-width="2"/>
-<path d="M109-106V-56H159" fill="url(#corner)"/>
-<rect x="-113" y="-80" width="44" height="44" rx="5" fill="#356957"/>
-<circle cx="-91" cy="-65" r="7.5" fill="#d5efdf"/><path d="M-105-43Q-91-63-77-43Z" fill="#d5efdf"/>
-<path d="M-54-67H80M-54-50H29" stroke="#567767" stroke-width="7" stroke-linecap="round"/>
-<path d="M-112-15H122M-112 6H114M-112 27H70M-112 60H126M-112 81H94" stroke="#829f8f" stroke-width="6" stroke-linecap="round"/>
-<path d="M-112 27H70" stroke="#52ad74" stroke-width="12" stroke-linecap="round" opacity=".58"/>
-<path d="M77 95L77 30 134 69 107 74 118 95 105 102 94 80Z" fill="#39ff14" stroke="#224927" stroke-width="2.5" stroke-linejoin="round"/>
-</g>
-<path d="M727 53H758M727 53V84M1128 239H1159M1159 208V239" fill="none" stroke="#72f16d" stroke-width="2" stroke-opacity=".7"/>
-<text x="54" y="148" font-family="monospace" font-size="74" font-weight="bold" letter-spacing="-4" fill="#a5ff9e">linkedin-agent</text>
-<rect x="627" y="116" width="17" height="40" fill="#39ff14"/>
-<text x="59" y="201" font-family="sans-serif" font-size="25" fill="#c1d9c1">Turn project progress into post drafts.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">linkedin-agent</title>
+  <desc id="d">A Git commit history feeds a draft LinkedIn post.</desc>
+  <path fill="#071c34" d="M0 0h1200v300H0z"/>
+  <g font-family="monospace">
+    <text x="46" y="143" font-size="72" font-weight="bold" fill="#e6f6ff">linkedin-agent</text>
+    <text x="50" y="203" font-size="30" fill="#7aeacc">GitHub activity → LinkedIn drafts</text>
+  </g>
+  <g fill="#071c34" stroke="#7aeacc" stroke-width="6">
+    <path d="M733 41v213m0-179q0 23 44 29t44 34v21q0 34-45 39t-43 37" fill="none"/>
+    <circle cx="733" cy="75" r="13"/><circle cx="733" cy="150" r="13"/>
+    <circle cx="821" cy="150" r="13"/><circle cx="733" cy="228" r="13"/>
+    <path d="M835 150h68"/>
+  </g>
+  <rect x="885" y="36" width="264" height="228" rx="18" fill="#fff"/>
+  <circle cx="932" cy="87" r="25" fill="#1768bb"/>
+  <path stroke="#284f77" stroke-width="10" d="M975 80h114M975 99h68M913 145h206M913 170h199M913 195h135"/>
+  <path stroke="#1768bb" stroke-width="14" stroke-linecap="round" d="M915 232h52"/>
+  <path stroke="#1768bb" stroke-width="4" d="M1059 183v23"/>
 </svg>
